@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-18T00:44:12.795Z",
+  "generatedAt": "2026-12-19T00:36:19.973Z",
   "sources": [
     {
       "id": "fx",
       "name": "European Central Bank euro reference rates (via Frankfurter API)",
       "url": "https://frankfurter.dev",
       "coverage": "Daily since 1999-01-04; stored as monthly averages + latest daily",
-      "lastObservation": "2026-12-17",
+      "lastObservation": "2026-12-18",
       "notes": "Cross rates between non-euro currencies are computed through the euro."
     },
     {
